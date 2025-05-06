@@ -1,6 +1,6 @@
 # Norrath Navigator
 
-assets/images/pic 003.jpg
+<img src="assets/images/pic 003.jpg" alt="Norrath Navigator Logo" width="720" align="canter">
 
 ## Welcome to Norrath Navigator
 
