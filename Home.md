@@ -1,6 +1,6 @@
 # Norrath Navigator
 
-!Norrath Navigator Logo
+assets/images/pic 003.jpg
 
 ## Welcome to Norrath Navigator
 
