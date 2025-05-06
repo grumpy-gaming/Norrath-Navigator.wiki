@@ -1,6 +1,6 @@
 # Norrath Navigator
 
-<img src="assets/images/pic 003.jpg" alt="Norrath Navigator Logo" width="720" align="canter">
+<img src="https://github.com/grumpy-gaming/Norrath-Navigator/blob/main/assets/images/pic 003.jpg" alt="Norrath Navigator Logo" width="720" align="canter">
 
 ## Welcome to Norrath Navigator
 
